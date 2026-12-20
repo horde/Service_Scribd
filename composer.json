@@ -1,5 +1,4 @@
 {
-    "minimum-stability": "dev",
     "name": "horde/service_scribd",
     "description": "Scribd client library",
     "type": "library",
@@ -12,23 +11,32 @@
             "role": "lead"
         }
     ],
-    "time": "2021-03-13",
-    "repositories": [
-        {
-            "type": "composer",
-            "url": "https://horde-satis.maintaina.com/"
-        }
-    ],
+    "time": "2026-12-19",
+    "repositories": [],
     "require": {
         "php": "^7.4 || ^8",
-        "horde/http": "^3 || dev-FRAMEWORK_6_0",
-        "horde/translation": "^3 || dev-FRAMEWORK_6_0",
-        "horde/xml_element": "^3 || dev-FRAMEWORK_6_0"
+        "horde/http": "^3",
+        "horde/translation": "^3",
+        "horde/xml_element": "^3"
     },
+    "require-dev": {},
     "suggest": {},
     "autoload": {
         "psr-0": {
             "Horde_Service_Scribd": "lib/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Horde\\Service\\Scribd\\Test\\": "test/"
+        }
+    },
+    "config": {
+        "allow-plugins": {}
+    },
+    "extra": {
+        "branch-alias": {
+            "dev-FRAMEWORK_6_1": "1.x-dev"
         }
     }
 }
